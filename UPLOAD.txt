@@ -1,1 +1,1 @@
-Upload the five HTML files, style.css, and images folder to the repository root. Keep your existing cv.pdf. Do not upload the zip itself.
+Upload contents to repository root, replacing existing HTML and CSS. Merge images and audio folders. Keep your existing cv.pdf.
