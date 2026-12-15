@@ -1,1 +1,1 @@
-Upload contents to repository root, replacing existing HTML and CSS. Merge images and audio folders. Keep your existing cv.pdf.
+Upload the five HTML files to the repository root. Keep existing cv.pdf, images/ and audio/. The full archive includes existing assets for convenience. CSS is embedded in index.html and cv.html.
