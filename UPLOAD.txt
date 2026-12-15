@@ -1,1 +1,1 @@
-Upload all five HTML files, style.css and the images folder to the root of your GitHub repository. Upload your approved public CV separately as cv.pdf. Do not upload this instruction file.
+Upload the five HTML files, style.css, and images folder to the repository root. Keep your existing cv.pdf. Do not upload the zip itself.
