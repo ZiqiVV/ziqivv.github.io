@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "title": "Vocal & Piano Recording",
+    "file": "recording.wav"
+  },
+  {
+    "title": "Build the Beat",
+    "file": "build-the-beat.wav"
+  },
+  {
+    "title": "Multitrack Mixing",
+    "file": "final-mix.wav"
+  }
+]
